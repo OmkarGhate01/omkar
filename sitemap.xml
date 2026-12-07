@@ -167,4 +167,67 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- Photo gallery -->
+  <url>
+    <loc>https://omkar-portfolio-ydov.onrender.com/gallery.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-snooker-shot.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate lining up a snooker shot</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-dark-portrait-shutter.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate black and white style portrait against a metal shutter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-street-style-white-sneakers.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate street style photo in black outfit and white sneakers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-heritage-street-walk.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate walking past a heritage stone building</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-silhouette-profile.jpg</image:loc>
+      <image:title>Silhouette side profile of Omkar Vijay Ghate</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-doorway-black-and-white.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate stepping through a doorway, black and white photo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-echoes-of-bombay-exhibition.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate at the Echoes of Bombay art exhibition</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-under-the-trees-1.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate standing under tall trees</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-under-the-trees-portrait.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate portrait under a tree canopy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-under-the-trees-2.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate looking up at the trees</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-smoke-house-cafe.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate at Smoke House Cafe</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-cafe-frame-wall.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate looking at a wall of framed photos in a cafe</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-green-wall-cafe.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate sitting in a cafe with a green plant wall</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://omkar-portfolio-ydov.onrender.com/assets/gallery/omkar-vijay-ghate-arcade-lights.jpg</image:loc>
+      <image:title>Omkar Vijay Ghate side profile at an arcade</image:title>
+    </image:image>
+  </url>
 </urlset>
